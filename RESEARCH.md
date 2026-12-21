@@ -29,3 +29,12 @@ Additive problems 11–1206, then geometry 91–1208. #1087 was chosen because G
   - A proof needs an intersective family. The natural complement of the quadratic pattern would represent the non-split pair sums m(θ)+m(θ^p) (θ ∈ F_{p²}) as sums of two F_p-rational curve points.
   - That would require the surface M+M to be a translation surface in a second way. A direct computation shows the only generation by curves of the form (s, b(s), ·) is the trivial one (translates of M). Diagonal twists of the third curve do not complement either (exhaustive search at p = 31).
 - **Status:** blocked. Next idea: non-moment curves with a second quadratic pattern whose discriminant is a non-square multiple of δ, i.e. a genuinely Ruzsa-type twist in dimension 3.
+
+## Round 3 (2026-12-21, 11:00–)
+- **#1192.** Random search (3000 curves) over lower-triangular images c = L·m: none complements the quadratic pattern m(x) − m(y) − m(z); about 30% stays uncovered, consistent with independent covers. Blocker unchanged.
+- **Search for a new problem via 2026 results.**
+  - The Erdős–Szemerédi sunflower proof (Bucić–He–Lee, arXiv:2610.26686) is already reflected in #857 and #856.
+  - The statuses decidable / verifiable / falsifiable in teorth/erdosproblems were used to pick computable targets.
+- **#835 (χ(J(2k,k)) = k+1?).** The open cases are k+1 prime (Ma–Tang). There, a positive answer needs a partition of all k-subsets of [2k] into k+1 Steiner systems S(k−1,k,2k), closed under complement (forum).
+  - Admissibility (divisibility of S(k−1,k,2k) and its derived designs) holds for every k+1 prime up to 200, so divisibility gives nothing.
+  - The only known S(t−1,t,2t) are S(3,4,8) and S(5,6,12), and no Steiner system with t ≥ 6 is known. Ruling out k = 16 means proving that S(15,16,32) does not exist. Real blocker; not pursued.
