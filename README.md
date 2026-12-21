@@ -9,7 +9,14 @@
 - With Pach–Tardos, this gives f(n) ≪ n^{3.1365}, improving Erdős–Purdy's n^{7/2}.
 - Erdős–Purdy's question f(n) ≤ n^{3+o(1)} is equivalent to the open isosceles-triangle problem T(n) ≤ n^{2+o(1)}.
 
-The upper bound is an immediate consequence of known results (Guth–Katz for disjoint equal segments, Pach–Tardos for isosceles triangles; the same decomposition appears in Charalambides, arXiv:1211.1776). It is recorded here because the problem page and the databases still list only the 1971 bounds. It settles nothing and reformulates the question.
+The upper bound is an immediate consequence of known results (Guth–Katz for disjoint equal segments, Pach–Tardos for isosceles triangles; the same decomposition appears in Charalambides, arXiv:1211.1776). It settles nothing and reformulates the question.
+
+**Priority: this is not a new record.**
+- W. Wan (Zenodo manuscript, 9–10 Dec 2026) already used the same reduction with a stronger isosceles bound, obtaining f(n) = O(n^{25/8}(log n)^{1/8}), which is better than the n^{3.1365} here.
+- A repository from 12 Dec 2026 (Ghuffy1/erdos-1087) claims the full bound n^{3+ε}. By the equivalence above, that would also settle the isosceles-triangle conjecture, so it deserves careful scrutiny.
+- We were not aware of these when writing. This note is best read as a clear, verified statement of the equivalence.
+
+**Review status.** The Erdős Problem a Day reviewers rated this note VERIFIED, as a consequence of Guth–Katz and Pach–Tardos.
 
 ## Files
 - `proof.md`: statement and proof.
