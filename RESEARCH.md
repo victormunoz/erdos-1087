@@ -46,3 +46,15 @@ Additive problems 11–1206, then geometry 91–1208. #1087 was chosen because G
 3. **Equal-weight cubic pattern.** No weight-preserving change of variables makes its discriminant proportional to F (sympy: only the degenerate solution k = 0). Its fibre is regular in any case (6 ordered triples), so it only covers when Frobenius = id.
 4. **Patterns m(x) − m(y) + λm(z).** Their fibre statistics match S₄ acting on 4 points (≈0.375/0.333/0.25/0.042 for 0/1/2/4 fixed points). Their joint coverage with the base does not show a shared discriminant (best joint uncovered fraction 0.116 at p = 61).
 **What would close it:** a separable pattern whose cover is an S₃ cubic with discriminant in the square class of F, or three quadratic conditions A, B, AB. None found. Possible routes: d > r with surface pieces (ruled pieces {(m(x), s·e + ψ(x))} have acceptable self-energy, E_3 ≍ p⁶), or other curve families. Not pursued further today.
+
+## Round 5: committed attempt at #1192, r = 3 (2026-12-21, 14:00–)
+Prior work found on Zenodo: MacKenzie (10.5281/zenodo.24896113, 6 Dec 2026, Lean) gets O_r(x log x) for every r via exact digit tilings of (Z/p^kZ)^r with p fixed, k → ∞. He proves that exact tilings of cyclic p-groups force the log.
+
+**Ideas tested and why each fails:**
+1. **MacKenzie with p large and k fixed** (so the number of levels is bounded). His bound is H_r = r!(1 + k·p^{r−1})N^r, so the per-level constant grows like p^{r−1}. Fails.
+2. **Monomial curves (±t^{e1}, ±t^{e2}, ±t^{e3}), e_i ≤ 7, three distinct curves** (Abel–Jacobi maps of cuspidal curves into G_a³, which have no symmetry between summands). Exhaustive search at p = 23: no pattern exceeds 70% coverage, so none is birational.
+3. **Frobenius twists.** A twisted form of a pattern by a deck involution σ is realisable with F_p-rational curves only if σ acts by reparametrisations fixing each curve up to translations c_i with Σ c_i = 0. For polynomial curves this forces c = 0 (trivial action). So no degree-2 pattern has a realisable twist; the "pair" mechanism is dead.
+4. **Higher dimension (d = 6, ruled surface pieces ψ_i(a,b) = α_i(a) + b·β_i(a)).** Ruzsa elimination on two pieces gives a_1, a_2 rationally in a_3. But to make the remaining equation linear in a_3, every extra coordinate of pieces 1 and 2 must lie in span{1, t, t²}. That puts those pieces in a hyperplane (degenerate: E_3 ≳ p⁷). In general, eliminating by a linear functional forces the pieces it kills into hyperplanes.
+5. **Fixed-p digit tilings with structured (non-random) digits.** To beat the random rate 1/p per level one needs Sidon-type digit functions mod p, impossible for small p by pigeonhole. For large p this is the same F_p problem.
+
+**Conclusion.** Every natural algebraic route reduces to: over F_p with large p, there must be either a birational separable pattern with non-degenerate pieces, or an intersective family of covers. All the constructions tried are obstructed. A new idea is needed (perhaps non-algebraic coverings of Z_m that are not tilings, which MacKenzie's obstruction does not rule out).
