@@ -20,3 +20,12 @@
 
 ## Candidates looked at in this session
 Additive problems 11–1206, then geometry 91–1208. #1087 was chosen because Guth–Katz plus Pach–Tardos give an immediate improvement and an exact reduction.
+
+## #1192, second round (2026-12-21, 10:20–)
+- **Linearization for r = 3 (proved by direct computation).** For the pattern m(x) − m(y) − m(z), write u = y+z, v = yz. The system becomes linear in x: (3/2)(g2+g1²)·x = g3 − g1³ + (3/2)g1(g2+g1²). So g is covered (outside g2+g1² = 0) iff δ(g) = −2F(g)/(9(g1²+g2)²) is a square in F_p, where F(g) = g1⁶ + 3g1⁴g2 − 8g1³g3 + 9g1²g2² − 12g1g2g3 + 9g2³ − 2g3². For the dilate λ·pattern the condition becomes F(g1, λg2, λ²g3). This is the r = 3 analogue of Ruzsa's (x,x²) − (y,y²).
+- **Energy with signed weights.** Choose r of the 2r variables whose weights contain no opposite pair and no zero-sum triple. This gives E_3 ≤ C p³ even with ±1 ∈ Λ, provided a ∉ {−2, −1/2}.
+- **Numerics.** Λ = {±1, ±2, ±3} and Λ = {±1, ±2, 3} cover F_p³ completely for every prime 29 ≤ p ≤ 113. With Λ = {1, −1, 2, 3} (p ≤ 199), the uncovered set is 0, 1 or 2 orbits of the symmetry g ↦ (μg1, μ²g2, μ³g3).
+- **Why this is not a proof (the blocker).** The uncovered fraction falls about ×0.36 per added pattern, consistent with independent covers. With independent (linearly disjoint) pattern covers, Chebotarev predicts a positive density of uncovered g for large p, about 10⁻⁸ for 20 patterns, which is invisible at p ≤ 200.
+  - A proof needs an intersective family. The natural complement of the quadratic pattern would represent the non-split pair sums m(θ)+m(θ^p) (θ ∈ F_{p²}) as sums of two F_p-rational curve points.
+  - That would require the surface M+M to be a translation surface in a second way. A direct computation shows the only generation by curves of the form (s, b(s), ·) is the trivial one (translates of M). Diagonal twists of the third curve do not complement either (exhaustive search at p = 31).
+- **Status:** blocked. Next idea: non-moment curves with a second quadratic pattern whose discriminant is a non-square multiple of δ, i.e. a genuinely Ruzsa-type twist in dimension 3.
